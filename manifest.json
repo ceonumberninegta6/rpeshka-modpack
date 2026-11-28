@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "files": [
+    {
+      "name": "architectury-13.0.12-neoforge.jar",
+      "size": 584731,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0"
+    },
+    {
+      "name": "ballastmod-0.1.1.jar",
+      "size": 30381,
+      "sha256": "7200de0da7fc271f51e7e1d7c436228d8b1f95114c58ff9c4dc82622786be699"
+    },
+    {
+      "name": "BrewinAndChewin-neoforge-4.5.0+1.21.1-RPeshkaFix.jar",
+      "size": 1575523,
+      "sha256": "9d559c97e3e122d07ddab300083de93ba0c69355f0fb655b3b66cc9c6f5206be"
+    },
+    {
+      "name": "chat_heads-0.15.7-neoforge-1.21.jar",
+      "size": 91948,
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
+    },
+    {
+      "name": "chatbubbles-1.1.0.jar",
+      "size": 68631,
+      "sha256": "bd95290c04b25d5ad8aa470254b0f394ab715a177080a3cc4a81702525d3d8e3"
+    },
+    {
+      "name": "create-1.21.1-6.0.10.jar",
+      "size": 19123767,
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "size": 33133981,
+      "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
+    },
+    {
+      "name": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
+      "size": 71022,
+      "sha256": "e72db1de46d39d761e7e7179f9696a8af52ef19d6e8317afc0bbb6458f745504"
+    },
+    {
+      "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "size": 861829,
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
+    },
+    {
+      "name": "entity_model_features-3.3.12-1.21-neoforge.jar",
+      "size": 656382,
+      "sha256": "3ba0bf7b487660920d12cc0ff6cb5de1763f024a080fe0cd7d64e1c8e0f7f190"
+    },
+    {
+      "name": "entity_texture_features-7.2.7-1.21-neoforge.jar",
+      "size": 811876,
+      "sha256": "6e4b1870d59ef6e337961c12a93760b05900e1e51c97def7953a4c5a551153ee"
+    },
+    {
+      "name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+      "size": 1524256,
+      "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914"
+    },
+    {
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "size": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "name": "ferritecore-7.0.3-neoforge.jar",
+      "size": 121559,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "size": 2540723,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "size": 618842,
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
+    },
+    {
+      "name": "lexiconfig-neoforge-1.4.22-novel.jar",
+      "size": 65318,
+      "sha256": "ddd7faf4cf9de2cff58afa5d80762d7db7fbc93951518e4cd714074620b8f54f"
+    },
+    {
+      "name": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "size": 774220,
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+    },
+    {
+      "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "size": 11347884,
+      "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a"
+    },
+    {
+      "name": "netmusic-1.5.2-neoforge+mc1.21.1.jar",
+      "size": 1472596,
+      "sha256": "731fba4b4d47256d5f44f8392b093b53c7d1c650b66111eda75b820f7f89a14b"
+    },
+    {
+      "name": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "size": 550771,
+      "sha256": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
+    },
+    {
+      "name": "playernickhud-1.0.0.jar",
+      "size": 2854,
+      "sha256": "96394fde543dd55b5206f921cc60bc966e3a4549602748ec73794638217464f6"
+    },
+    {
+      "name": "ragdoll_corpse-1.21.1-0.4.0 (1).jar",
+      "size": 886046,
+      "sha256": "86fee7f780560a3168440e56cb635d116d5b6dd19aececa10e0194ae5926e8f1"
+    },
+    {
+      "name": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+      "size": 266738,
+      "sha256": "9e636024b592b580b53b32d38aedcd1ff5e0a429b0b1b79629ef628e0199e881"
+    },
+    {
+      "name": "rpcommand-1.0.0.jar",
+      "size": 137461,
+      "sha256": "e50a77033402d098e6c5d7bf50ee3cd1f11317057b7af90661e37290c48c3700"
+    },
+    {
+      "name": "sable_player_ragdoll-1.21.1-0.8.1 (2).jar",
+      "size": 1529067,
+      "sha256": "2cbb2c004d899975367d23be34e631db22bfc811adce70d3391d079c58d19597"
+    },
+    {
+      "name": "sable-neoforge-1.21.1-2.0.6.jar",
+      "size": 12986135,
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+    },
+    {
+      "name": "simpleradio-neoforge-1.21.1-4.5.7.9.jar",
+      "size": 1016130,
+      "sha256": "9a1a46cfdfb4c876de48a49149ae30879a6b23831f415cee76fc3e86e1c84ac8"
+    },
+    {
+      "name": "sit-1.21.1-1.4.jar",
+      "size": 14031,
+      "sha256": "a726385d1c6781f93906dce38d125fe5f4da32b10ae5601bf855773939603c04"
+    },
+    {
+      "name": "snowundertrees-1.21.1-1.7.jar",
+      "size": 33281,
+      "sha256": "744eb08f8438272f1792f2793795165b9d0ac1002e68d02610b0b521a7f65eb6"
+    },
+    {
+      "name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "size": 483373,
+      "sha256": "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
+    },
+    {
+      "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "size": 1292934,
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    },
+    {
+      "name": "sweety_garden-1.0.3b-neoforge-1.21.1.jar",
+      "size": 188154,
+      "sha256": "2b4460752217dc65dabf56f974bbcc9223957a80c0d03e9a21247ff5e2c8db6e"
+    },
+    {
+      "name": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "size": 63870495,
+      "sha256": "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
+    },
+    {
+      "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+      "size": 4918442,
+      "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+    },
+    {
+      "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "size": 1118651,
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
+    },
+    {
+      "name": "zoomify-neoforge-1.5.0.jar",
+      "size": 462903,
+      "sha256": "d21955b3ca75e61ac3de8c9b25faa27b729ceeb1d71b950d965c38d4e6abd2f6"
+    }
+  ]
+}
