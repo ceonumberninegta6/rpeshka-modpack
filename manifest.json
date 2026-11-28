@@ -89,6 +89,11 @@
       "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
     },
     {
+      "name": "lambdynamiclights-4.8.11+1.21.1.jar",
+      "size": 2023375,
+      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763"
+    },
+    {
       "name": "lexiconfig-neoforge-1.4.22-novel.jar",
       "size": 65318,
       "sha256": "ddd7faf4cf9de2cff58afa5d80762d7db7fbc93951518e4cd714074620b8f54f"
@@ -102,11 +107,6 @@
       "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
       "size": 11347884,
       "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a"
-    },
-    {
-      "name": "netmusic-1.5.2-neoforge+mc1.21.1.jar",
-      "size": 1472596,
-      "sha256": "731fba4b4d47256d5f44f8392b093b53c7d1c650b66111eda75b820f7f89a14b"
     },
     {
       "name": "Platform-neoforge-1.21.1-1.4.2.jar",
