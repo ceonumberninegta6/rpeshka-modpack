@@ -19,9 +19,9 @@
       "sha256": "9d559c97e3e122d07ddab300083de93ba0c69355f0fb655b3b66cc9c6f5206be"
     },
     {
-      "name": "chat_heads-0.15.7-neoforge-1.21.jar",
-      "size": 91948,
-      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
+      "name": "chat_heads-0.15.7-RPeshka.jar",
+      "size": 90670,
+      "sha256": "8f7da7e1e475c43ddcd427d91a2be5f0589e6c4d551d7dbf43f845664ff047fb"
     },
     {
       "name": "chatbubbles-1.1.0.jar",
@@ -114,11 +114,6 @@
       "sha256": "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
     },
     {
-      "name": "playernickhud-1.0.0.jar",
-      "size": 2953,
-      "sha256": "839bb91a5e54d973a745dcaa753a95079aaad9371984c3b7dfbcdd95c5481849"
-    },
-    {
       "name": "ragdoll_corpse-1.21.1-0.4.0 (1).jar",
       "size": 886046,
       "sha256": "86fee7f780560a3168440e56cb635d116d5b6dd19aececa10e0194ae5926e8f1"
@@ -132,11 +127,6 @@
       "name": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
-    },
-    {
-      "name": "rpcommand-1.0.0.jar",
-      "size": 137461,
-      "sha256": "e50a77033402d098e6c5d7bf50ee3cd1f11317057b7af90661e37290c48c3700"
     },
     {
       "name": "sable_player_ragdoll-1.21.1-0.8.1 (2).jar",
