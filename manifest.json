@@ -39,6 +39,11 @@
       "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
     },
     {
+      "name": "createbigcannons-5.11.7+mc.1.21.1.jar",
+      "size": 3771506,
+      "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+    },
+    {
       "name": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
       "size": 71022,
       "sha256": "e72db1de46d39d761e7e7179f9696a8af52ef19d6e8317afc0bbb6458f745504"
@@ -110,8 +115,8 @@
     },
     {
       "name": "playernickhud-1.0.0.jar",
-      "size": 2854,
-      "sha256": "96394fde543dd55b5206f921cc60bc966e3a4549602748ec73794638217464f6"
+      "size": 2953,
+      "sha256": "839bb91a5e54d973a745dcaa753a95079aaad9371984c3b7dfbcdd95c5481849"
     },
     {
       "name": "ragdoll_corpse-1.21.1-0.4.0 (1).jar",
@@ -122,6 +127,11 @@
       "name": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
       "size": 266738,
       "sha256": "9e636024b592b580b53b32d38aedcd1ff5e0a429b0b1b79629ef628e0199e881"
+    },
+    {
+      "name": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+      "size": 76369,
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
     },
     {
       "name": "rpcommand-1.0.0.jar",
@@ -175,8 +185,8 @@
     },
     {
       "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
-      "size": 4918442,
-      "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
+      "size": 4894875,
+      "sha256": "9d693ccf356e1da480f323351f6df20eb497b6a564f5eecc5f4a6c7c37d733b7"
     },
     {
       "name": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
