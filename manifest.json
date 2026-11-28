@@ -169,6 +169,11 @@
       "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
     },
     {
+      "name": "spittingimage-2v-1.21.1-neoforge.jar",
+      "size": 23434,
+      "sha256": "7b70a128f0537a630fa2072c2627c68cadcc5e6fee1c28f6a3c28ada551ebdc4"
+    },
+    {
       "name": "sweety_garden-1.0.3b-neoforge-1.21.1.jar",
       "size": 188154,
       "sha256": "2b4460752217dc65dabf56f974bbcc9223957a80c0d03e9a21247ff5e2c8db6e"
