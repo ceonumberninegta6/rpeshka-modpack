@@ -129,6 +129,11 @@
       "sha256": "9e636024b592b580b53b32d38aedcd1ff5e0a429b0b1b79629ef628e0199e881"
     },
     {
+      "name": "ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 83035,
+      "sha256": "5aab7282d287a7de64d6be4e20f4c3b9c577add436ac89fd643b6ce9b4445738"
+    },
+    {
       "name": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
