@@ -19,9 +19,9 @@
       "sha256": "9d559c97e3e122d07ddab300083de93ba0c69355f0fb655b3b66cc9c6f5206be"
     },
     {
-      "name": "chat_heads-0.15.7-RPeshka.jar",
-      "size": 90670,
-      "sha256": "8f7da7e1e475c43ddcd427d91a2be5f0589e6c4d551d7dbf43f845664ff047fb"
+      "name": "chat_heads-0.15.7-RPeshka-NoOffset.jar",
+      "size": 90675,
+      "sha256": "ce75047c95414602fbe31642a52fb825d52152e61ab7a146c8fb15fc6b951500"
     },
     {
       "name": "chatbubbles-1.1.0.jar",
@@ -39,14 +39,24 @@
       "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
     },
     {
+      "name": "createbetterfps-1.21.1-1.1.5.jar",
+      "size": 26542,
+      "sha256": "13fff8caa3fd6de652d12f8a989180c502bc11009e2a16bb0f89bb47fa57bac3"
+    },
+    {
       "name": "createbigcannons-5.11.7+mc.1.21.1.jar",
       "size": 3771506,
       "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
     },
     {
       "name": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
-      "size": 71022,
-      "sha256": "e72db1de46d39d761e7e7179f9696a8af52ef19d6e8317afc0bbb6458f745504"
+      "size": 74656,
+      "sha256": "3d84e9b4644f83dbe9f4a0acf28fa592f6758fbdbf7761b63b5e3ff4d49e03e2"
+    },
+    {
+      "name": "diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar",
+      "size": 1270733,
+      "sha256": "bee4008962688e2d7b9263e7ec86c47ada1493cf775e7f5716bb4c71b7f3cb9f"
     },
     {
       "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
@@ -79,6 +89,11 @@
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
     },
     {
+      "name": "handson_delight-neoforge-1.21.1-1.8.0.jar",
+      "size": 2105685,
+      "sha256": "a227090996bc8f15cfbf4b2865fba43c4d62061949e9f41b72d46450d8e05143"
+    },
+    {
       "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "size": 2540723,
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
@@ -102,6 +117,11 @@
       "name": "lithium-neoforge-0.15.4+mc1.21.1.jar",
       "size": 774220,
       "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+    },
+    {
+      "name": "loconautics-0.1.4BETA.jar",
+      "size": 5282590,
+      "sha256": "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
     },
     {
       "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
