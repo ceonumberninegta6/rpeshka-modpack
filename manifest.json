@@ -99,6 +99,11 @@
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
     },
     {
+      "name": "ishite_v_korablyah-1.0.0.jar",
+      "size": 2052086,
+      "sha256": "a89b80704858fc4568660fd49227625997b4b55bd4436105d1eab6863d52f6a2"
+    },
+    {
       "name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
       "size": 618842,
       "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
@@ -157,11 +162,6 @@
       "name": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
-    },
-    {
-      "name": "rpeshka-records-1.0.0.jar",
-      "size": 2052119,
-      "sha256": "b447f5d5dae41d7a2319cdf0cf9300855e1071a87ff8959cabe58ae0e18522b0"
     },
     {
       "name": "sable_player_ragdoll-1.21.1-0.8.1 (2).jar",
