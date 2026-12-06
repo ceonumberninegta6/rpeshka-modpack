@@ -99,9 +99,14 @@
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
     },
     {
-      "name": "ishite_v_korablyah-1.0.0.jar",
-      "size": 2052086,
-      "sha256": "a89b80704858fc4568660fd49227625997b4b55bd4436105d1eab6863d52f6a2"
+      "name": "ishite_v_korablyah-1.0.4-15percent.jar",
+      "size": 2051951,
+      "sha256": "8c382499c88aa1c56087a0b13b6bae7ce1d2e9f0d5e36023f8db1d6c70d2e3cb"
+    },
+    {
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "size": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
     },
     {
       "name": "konkrete_neoforge_1.9.9_MC_1.21.jar",
@@ -127,6 +132,11 @@
       "name": "loconautics-0.1.4BETA.jar",
       "size": 5282590,
       "sha256": "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
+    },
+    {
+      "name": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "size": 347249,
+      "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1"
     },
     {
       "name": "naturalist-2.0.7-neoforge-1.21.1.jar",
