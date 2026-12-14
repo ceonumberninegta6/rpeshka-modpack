@@ -89,16 +89,6 @@
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
     },
     {
-      "name": "figura-0.1.6+1.21.1-neoforge-mc.jar",
-      "size": 2253181,
-      "sha256": "f379147b52953e8013c27ee5b9d1552618b649f80a0cbe974ed0c6e8de89515c"
-    },
-    {
-      "name": "figuraextrabone-0.0.3-neoforge-1.21.1.jar",
-      "size": 34988,
-      "sha256": "0db02e1390c25c79726bd20c2e15fc4269cea894812413de05df2d5d4cc09a0e"
-    },
-    {
       "name": "handson_delight-neoforge-1.21.1-1.8.0.jar",
       "size": 2105685,
       "sha256": "a227090996bc8f15cfbf4b2865fba43c4d62061949e9f41b72d46450d8e05143"
@@ -189,9 +179,9 @@
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
     },
     {
-      "name": "rpeshka-venik-2.0.2.jar",
-      "size": 40449,
-      "sha256": "bba75e0e8b3c2dfb27408ccde53a9055c124b95243dac49cd5741de99c7c21e4"
+      "name": "rpeshka-venik-2.0.3.jar",
+      "size": 40479,
+      "sha256": "a9c4fb8cbc257c1b61dd7114b5beaf162416512d45e7064e52f9e5fdf8e2a7b9"
     },
     {
       "name": "sable_player_ragdoll-1.21.1-0.8.1 (2).jar",
