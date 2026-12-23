@@ -50,8 +50,8 @@
     },
     {
       "name": "customloadingscreen-0.2.1+1.21.1-neoforge.jar",
-      "size": 74656,
-      "sha256": "3d84e9b4644f83dbe9f4a0acf28fa592f6758fbdbf7761b63b5e3ff4d49e03e2"
+      "size": 74874,
+      "sha256": "49fd42e095a74a528644b8c428842dd2e35675c89074275b2518023bb56aae52"
     },
     {
       "name": "diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar",
@@ -182,6 +182,11 @@
       "name": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+    },
+    {
+      "name": "rpeshka-locator-fix-1.0.0.jar",
+      "size": 4851,
+      "sha256": "cea8743acb52907eabafc58c7a7702045729168711e69f0467f6af10339d0796"
     },
     {
       "name": "rpeshka-venik-2.0.6.jar",
